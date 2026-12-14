@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice chapter5.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice_chapter5.Form1.resources
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice_chapter5.Properties.Resources.resources
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice chapter5.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice chapter5.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\bin\Debug\practice chapter5.exe.config
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\bin\Debug\practice chapter5.exe
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\bin\Debug\practice chapter5.pdb
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice chapter5.exe
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice chapter5.pdb
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice chapter5.exe.config
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\practice.Form1.resources
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\ch5_pr2.Form1.resources
+C:\Users\hp\Desktop\practice chapter5\practice chapter5\obj\Debug\student_Result_calculator.Form1.resources
